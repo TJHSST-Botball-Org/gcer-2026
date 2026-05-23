@@ -9,7 +9,7 @@ class M00SetupMission(SetupMission):
 
     The setup mission is the right place for:
       - Moving servos to their starting positions
-      - Running the IR sensor calibration (black / white thresholds)
+      - Running a basic drivetrain smoke test
       - Waiting for the light-start signal or a button press
     """
 
@@ -19,9 +19,10 @@ class M00SetupMission(SetupMission):
             Defs.arm_servo.up(),
             Defs.claw_servo.open(),
 
-            # Calibrate IR sensors: the robot first sees black tape, then
-            # white surface. distance_cm controls how far it drives for each.
-            calibrate(distance_cm=50),
+            # Temporary smoke test: verify the drivetrain can move without
+            # requiring external IR sensors or calibration surfaces.
+            drive_forward(cm=20),
+            drive_backward(cm=20),
 
             # Wait for the human to press the button -> Handled automatically
             #- wait for light if light sensor is available
