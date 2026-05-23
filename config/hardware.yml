@@ -1,6 +1,6 @@
 button:
   type: DigitalSensor
-  port: 10
+  port: 2
 imu:
   type: IMU
 front_left_ir_sensor:
@@ -9,5 +9,30 @@ front_left_ir_sensor:
 front_right_ir_sensor:
   type: IRSensor
   port: 2
-_motors: !include-merge 'motors.yml'
-_servos: !include-merge 'servos.yml'
+left_motor:
+  type: Motor
+  port: 0
+  inverted: false
+  calibration:
+    ticks_to_rad: 1.72e-05
+    vel_lpf_alpha: 0.8
+right_motor:
+  type: Motor
+  port: 1
+  inverted: false
+  calibration:
+    ticks_to_rad: 1.75e-05
+    vel_lpf_alpha: 0.8
+arm_servo:
+  type: Servo
+  port: 0
+  positions:
+    up: 20
+    hold: 90
+    down: 160
+claw_servo:
+  type: Servo
+  port: 1
+  positions:
+    open: 40
+    closed: 150

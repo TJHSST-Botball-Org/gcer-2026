@@ -20,12 +20,12 @@ class M03DeliverObjectMission(Mission):
             # Stop when the rear sensor sees black (cross-tape marker) AND
             # at least 20 cm have been covered (avoids early false triggers).
             follow_line_single(
-                Defs.front.left,
+                Defs.front_left_ir_sensor,
                 speed=0.8,
                 side=LineSide.LEFT,
                 kp=0.5,
                 kd=0.1,
-            ).until(after_cm(20) & on_black(Defs.front.right)),
+            ).until(after_cm(20) & on_black(Defs.front_right_ir_sensor)),
 
             # Approach the drop-off point while lowering the arm so the
             # object is already at the right height when we stop.

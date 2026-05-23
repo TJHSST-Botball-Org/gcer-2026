@@ -4,6 +4,7 @@ from raccoon.drive import AxisVelocityControlConfig, ChassisVelocityControlConfi
 from raccoon.foundation import Feedforward, PidConfig, PidGains
 from raccoon.kinematics_differential import DifferentialKinematics
 from raccoon.motion import AxisConstraints, UnifiedMotionPidConfig
+from raccoon.odometry_fused import FusedOdometry, FusedOdometryConfig
 from raccoon.robot.api import GenericRobot
 from raccoon.robot.geometry import SensorPosition, WheelPosition
 
@@ -33,7 +34,7 @@ class Robot(GenericRobot):
         left_motor=defs.left_motor,
         right_motor=defs.right_motor,
         wheel_radius=0.0345,
-        wheelbase=0.16,
+        wheelbase=0.175,
     )
     drive = Drive(
         kinematics=kinematics,
@@ -53,6 +54,7 @@ class Robot(GenericRobot):
         ),
         imu=defs.imu,
     )
+    odometry = FusedOdometry(defs.imu, kinematics, FusedOdometryConfig(bemf_trust=1.0))
     motion_pid_config = UnifiedMotionPidConfig(
         distance=PidConfig(
             kp=2.0,

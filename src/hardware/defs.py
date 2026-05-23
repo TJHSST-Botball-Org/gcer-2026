@@ -8,18 +8,18 @@ from raccoon.step.servo.preset import ServoPreset
 
 class Defs:
     imu = IMU()
-    button = DigitalSensor(port=10)
+    button = DigitalSensor(port=2)
     front_left_ir_sensor = IRSensor(port=1)
     front_right_ir_sensor = IRSensor(port=2)
     left_motor = Motor(
         port=0,
         inverted=False,
-        calibration=MotorCalibration(ticks_to_rad=1.741e-05, vel_lpf_alpha=1.0),
+        calibration=MotorCalibration(ticks_to_rad=1.72e-05, vel_lpf_alpha=0.8),
     )
     right_motor = Motor(
         port=1,
-        inverted=True,
-        calibration=MotorCalibration(ticks_to_rad=1.712e-05, vel_lpf_alpha=1.0),
+        inverted=False,
+        calibration=MotorCalibration(ticks_to_rad=1.75e-05, vel_lpf_alpha=0.8),
     )
     arm_servo = ServoPreset(
         Servo(port=0), positions={"up": 20, "hold": 90, "down": 160}

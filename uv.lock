@@ -7,9 +7,9 @@ resolution-markers = [
 ]
 
 [[package]]
-name = "examplebot"
+name = "my-robot"
 version = "0.1.0"
-source = { virtual = "." }
+source = { editable = "." }
 dependencies = [
     { name = "raccoon", version = "3.3.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
     { name = "raccoon", version = "4.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
@@ -17,9 +17,6 @@ dependencies = [
 
 [package.metadata]
 requires-dist = [{ name = "raccoon", specifier = ">=1.0.0" }]
-
-[package.metadata.requires-dev]
-dev = []
 
 [[package]]
 name = "raccoon"

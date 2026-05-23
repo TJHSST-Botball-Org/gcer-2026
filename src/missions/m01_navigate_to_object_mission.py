@@ -37,7 +37,8 @@ class M01NavigateToObjectMission(Mission):
             # Drive forward until both front sensors see black,
             # meaning we have reached the target marker.
             drive_forward().until(
-                on_black(Defs.front.left) & on_black(Defs.front.right)
+                on_black(Defs.front_left_ir_sensor)
+                & on_black(Defs.front_right_ir_sensor)
             ),
 
             # Back up slightly so the arm can reach the object cleanly

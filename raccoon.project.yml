@@ -1,7 +1,8 @@
 name: MyRobot
 uuid: 88cb2395-ed91-4991-a3e1-aace6b09ac57
 
-robot: !include 'config/robot.yml'
-missions: !include 'config/missions.yml'
-definitions: !include 'config/hardware.yml'
-connection: !include 'config/connection.yml'
+robot: !include config/robot.yml
+missions: !include config/missions.yml
+definitions: !include config/hardware.yml
+connection: !include config/connection.yml
+format_version: 2

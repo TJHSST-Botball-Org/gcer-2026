@@ -3,24 +3,10 @@ shutdown_in: 120   # seconds until the program auto-exits (prevents runaway robo
 drive:
   kinematics:
     type: differential
-    wheel_radius: 0.0345   # metres — measure with calipers
-    wheelbase: 0.16        # metres — distance between left and right wheel contact points
+    wheel_radius: 0.0345
+    wheelbase: 0.175
     left_motor: left_motor
     right_motor: right_motor
-
-  # Chassis-level velocity controller.
-  # These values are produced by `raccoon calibrate` — run it once per robot to
-  # characterise your drivetrain and write accurate values here.
-  #
-  # The controller output is corrected chassis velocity (same units as input):
-  #   vx in m/s, vy in m/s, wz in rad/s.
-  # It is NOT a raw motor duty cycle — do not set kV to a large number.
-  #
-  # Good starting defaults until you calibrate:
-  #   ff.kS = 0.0  (static friction offset; calibrate sets this to ~0.05–0.15)
-  #   ff.kV = 1.0  (gain; leave at 1.0 — the STM32 handles actual motor PID)
-  #   ff.kA = 0.0  (acceleration feed-forward; rarely needed)
-  #   pid all 0.0  (add a small kp only if straight-line drift is noticeable)
   vel_config:
     vx:
       pid:
@@ -116,14 +102,14 @@ physical:
   width_cm: 18.0
   length_cm: 22.0
   sensors:
-    - name: front_left_ir_sensor
-      x_cm: -6.0
-      y_cm: 13.0
-      clearance_cm: 1.0
-    - name: front_right_ir_sensor
-      x_cm: 6.0
-      y_cm: 13.0
-      clearance_cm: 1.0
+  - name: front_left_ir_sensor
+    x_cm: -6.0
+    y_cm: 13.0
+    clearance_cm: 1.0
+  - name: front_right_ir_sensor
+    x_cm: 6.0
+    y_cm: 13.0
+    clearance_cm: 1.0
   rotation_center:
     x_cm: 9.0
     y_cm: 7.0
