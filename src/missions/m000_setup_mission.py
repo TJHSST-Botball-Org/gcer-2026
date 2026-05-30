@@ -2,7 +2,7 @@ from raccoon import *
 from src.hardware.defs import Defs
 
 
-class M00SetupMission(SetupMission):
+class M000SetupMission(SetupMission):
     """
     Runs once before the match.
 

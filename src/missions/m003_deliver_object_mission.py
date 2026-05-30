@@ -3,7 +3,7 @@ from src.hardware.defs import Defs
 from src.steps.arm_steps import release_object
 
 
-class M03DeliverObjectMission(Mission):
+class M003DeliverObjectMission(Mission):
     """
     Navigate to the delivery zone and deposit the object.
 

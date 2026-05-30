@@ -11,10 +11,10 @@ from raccoon.robot.geometry import SensorPosition, WheelPosition
 from src.hardware.defs import Defs
 
 
-from src.missions.m00_setup_mission import M00SetupMission
-from src.missions.m01_navigate_to_object_mission import M01NavigateToObjectMission
-from src.missions.m02_collect_object_mission import M02CollectObjectMission
-from src.missions.m03_deliver_object_mission import M03DeliverObjectMission
+from src.missions.m000_setup_mission import M000SetupMission
+from src.missions.m001_navigate_to_object_mission import M001NavigateToObjectMission
+from src.missions.m002_collect_object_mission import M002CollectObjectMission
+from src.missions.m003_deliver_object_mission import M003DeliverObjectMission
 
 
 def _build_chassis_vel_config(vx=None, vy=None, wz=None):
@@ -95,11 +95,11 @@ class Robot(GenericRobot):
     )
     shutdown_in = 120
     missions = [
-        M01NavigateToObjectMission(),
-        M02CollectObjectMission(),
-        M03DeliverObjectMission(),
+        M001NavigateToObjectMission(),
+        M002CollectObjectMission(),
+        M003DeliverObjectMission(),
     ]
-    setup_mission = M00SetupMission()
+    setup_mission = M000SetupMission()
     shutdown_mission = None
     width_cm = 18.0
     length_cm = 22.0
