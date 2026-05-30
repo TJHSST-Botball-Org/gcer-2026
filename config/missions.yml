@@ -1,4 +1,4 @@
-#- M000SetupMission: setup
+- M000SetupMission: setup
 - M001NavigateToObjectMission
 - M002CollectObjectMission
 - M003DeliverObjectMission
