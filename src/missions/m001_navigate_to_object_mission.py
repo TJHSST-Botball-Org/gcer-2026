@@ -2,7 +2,7 @@ from raccoon import *
 from src.hardware.defs import Defs
 
 
-class M01NavigateToObjectMission(Mission):
+class M001NavigateToObjectMission(Mission):
     """
     Drive from the start position to the object pick-up zone.
 
