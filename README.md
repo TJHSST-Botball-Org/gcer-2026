@@ -1,22 +1,22 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/htl-stp-ecer/.github/main/profile/raccoon-logo.svg" alt="raccoon-example" width="100"/>
+<img src="https://raw.githubusercontent.com/htl-stp-ecer/.github/main/profile/raccoon-logo.svg" alt="TJHSST Botball RaccoonOS robot" width="100"/>
 
-# raccoon-example
+# TJHSST Botball Team RaccoonOS Code
 
-**A clean, fully-commented reference robot built with RaccoonOS.**
+**Competition robot code for TJHSST Botball, built on RaccoonOS.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=ffdd54)
 ![Platform](https://img.shields.io/badge/Platform-KIPR%20Wombat-orange)
 
-> 📖 **Full documentation at [raccoon-docs.pages.dev](https://raccoon-docs.pages.dev/)**
+> Built for TJHSST Botball team workflow and robot development on [RaccoonOS](https://raccoon-docs.pages.dev/).
 
 </div>
 
 ---
 
-Use this as your starting point when reading the documentation or setting up a new robot. Every file is written to be readable first — no competition pressure, no half-finished experiments, no commented-out blocks.
+This repository contains TJHSST Botball team code running on RaccoonOS. It is not a generic example project.
 
 ---
 
@@ -83,8 +83,8 @@ examplebot/
 
 ```bash
 # Clone and enter the project
-git clone https://github.com/htl-stp-ecer/raccoon-example.git
-cd raccoon-example
+git clone https://github.com/TJHSST-Botball-Org/gcer-2026.git
+cd gcer-2026
 
 # Connect to your Wombat and run
 raccoon connect <PI_ADDRESS>
